@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;700&display=swap");
+
+:root {
+  --glass: #d9f2ea;
+  --ink: #0b2a3c;
+  --coral: #d9432a;
+  --sun: #ffc93c;
+  --white: #fbfdfc;
+  --sky: #cfe6fb;
+  --violet: #5b3fa8;
+  --teal: #0f766e;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--glass);
+  background-image: radial-gradient(rgba(11, 42, 60, 0.1) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+  color: var(--ink);
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.font-display {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.font-hand {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.bg-hero {
+  background:
+    radial-gradient(circle at 88% 18%, rgba(255, 201, 60, 0.4), transparent 42%),
+    radial-gradient(circle at 8% 92%, rgba(91, 63, 168, 0.2), transparent 46%),
+    linear-gradient(160deg, #e4f3ee 0%, #d6e9fa 100%);
+}
+
+.bg-about {
+  background-color: #fdf1dc;
+  background-image: radial-gradient(rgba(217, 67, 42, 0.16) 2px, transparent 2px);
+  background-size: 26px 26px;
+}
+
+.bg-projects {
+  background-color: #ebe5fa;
+  background-image:
+    linear-gradient(rgba(91, 63, 168, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(91, 63, 168, 0.09) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+.photo-frame {
+  background-color: var(--coral);
+  transform: rotate(3deg);
+  box-shadow: 10px 10px 0 var(--ink);
+}
+
+.photo-frame img {
+  transform: rotate(-3deg) scale(0.94);
+}
+
+.squiggle {
+  text-decoration: underline wavy var(--coral);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 7px;
+}
+
+#contact .squiggle {
+  text-decoration-color: var(--sun);
+}
+
+.note {
+  transform: none;
+}
+
+.card-edge {
+  border: 3px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.tag {
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+}
+
+a:focus-visible,
+video:focus-visible {
+  outline: 4px solid var(--coral);
+  outline-offset: 3px;
+}
+
+.nav-link:hover {
+  text-decoration: underline wavy var(--coral);
+  text-underline-offset: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

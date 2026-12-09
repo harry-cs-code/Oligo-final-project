@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prince Harry Oligo | IT Student Portfolio</title>
+  <meta name="description" content="Portfolio of Prince Harry Oligo, an IT student from Manila who designs interfaces, builds databases and codes websites.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="overflow-x-hidden bg-[#d9f2ea]">
+
+  <header class="sticky top-0 z-50 border-b-4 border-[var(--ink)] bg-[var(--sun)]">
+    <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-1 px-5 py-3" aria-label="Main navigation">
+      <a href="#hero" class="font-display text-xl font-extrabold">Prince Harry Oligo</a>
+      <ul class="flex flex-wrap gap-x-5 gap-y-1 text-sm font-bold">
+        <li><a class="nav-link" href="#video">Video</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="bg-hero bg-[#dcefee]">
+    <section id="hero" class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-[1.3fr_1fr] md:py-24">
+      <div>
+        <h1 class="font-display text-5xl font-extrabold sm:text-6xl lg:text-7xl">Prince Harry Oligo</h1>
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="#projects" class="card-edge bg-[var(--coral)] px-6 py-3 font-bold text-[var(--white)]">See my projects</a>
+          <a href="#contact" class="card-edge bg-[var(--white)] px-6 py-3 font-bold">Say hello</a>
+        </div>
+      </div>
+      <div class="photo-frame mx-auto w-full max-w-xs p-4 md:max-w-sm">
+        <img src="image/profile.jpg" alt="Portrait of Prince Harry Oligo in neat attire against a plain background" width="600" height="750" class="aspect-[4/5] w-full bg-[var(--glass)] object-cover">
+      </div>
+    </section>
+    </div>
+
+    <section id="video" class="border-y-4 border-[var(--ink)] bg-[var(--violet)] py-16 text-[var(--white)]">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-[1fr_1.2fr]">
+        <div>
+          <h2 class="font-display text-4xl font-extrabold sm:text-5xl">30 seconds with me</h2>
+          <p class="mt-4 max-w-md text-lg">
+            A short hello, then a look at one of my projects and how I built it.
+          </p>
+          <p class="font-hand mt-6 inline-block rounded-full bg-[var(--sun)] px-4 py-1 text-xl text-[var(--ink)]">press play, it's short</p>
+        </div>
+        <video class="w-full border-4 border-[var(--sun)] bg-black" controls preload="metadata" playsinline>
+          <source src="videos/intro.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <div class="bg-about bg-[#fdf1dc]">
+    <section id="about" class="mx-auto max-w-6xl px-5 py-20">
+      <h2 class="font-display text-4xl font-extrabold sm:text-5xl">About me</h2>
+      <div class="mt-10 grid gap-10 md:grid-cols-[1.4fr_1fr]">
+        <div class="max-w-prose space-y-5 text-lg">
+          <p>
+            I grew up in <strong>Manila</strong> and I'm now studying IT. I enjoy the part of a project where a rough idea becomes a plan, like a sketch of the screens or a diagram of the tables.
+          </p>
+          <p>
+            I became interested in technology when<strong>I received my first cellphone.</strong>. I enjoy using technology because it helps me express my creativity and bring my ideas to life.
+          
+          </p>
+            What keeps me going is <strong>continuous growth and learning.</strong>. I strive to improve myself and gain new knowledge every day.
+          </p>
+        </div>
+        <aside class="card-edge self-start bg-[var(--sun)] p-6">
+          <h3 class="font-display text-2xl font-extrabold">Currently into</h3>
+          <ul class="mt-4 list-disc space-y-2 pl-5">
+            <li>Online games</li>
+            <li>Listening to music on Spotify</li>
+            <li>Running whenever I need to clear my mind</li>
+          </ul>
+          <p class="font-hand mt-6 text-2xl text-[var(--ink)]">"Success is the sum of small efforts, repeated day in and day out."</p>
+        </aside>
+      </div>
+    </section>
+    </div>
+
+    <section id="skills" class="border-y-4 border-[var(--ink)] bg-[var(--sky)] py-20">
+      <div class="mx-auto max-w-6xl px-5">
+        <h2 class="font-display text-4xl font-extrabold sm:text-5xl">Skills and tools</h2>
+        <p class="mt-4 max-w-xl text-lg">Tools I have used in my school projects.</p>
+        <div class="mt-10 grid gap-8 md:grid-cols-3">
+          <article class="card-edge bg-[var(--sun)] p-6">
+            <h3 class="font-display text-2xl font-extrabold">Design</h3>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              <li class="tag bg-[var(--white)] px-3 py-1 text-sm font-bold">Figma</li>
+              <li class="tag bg-[var(--white)] px-3 py-1 text-sm font-bold">Wireframing</li>
+              <li class="tag bg-[var(--white)] px-3 py-1 text-sm font-bold">Color and type choices</li>
+            </ul>
+          </article>
+          <article class="card-edge bg-[var(--coral)] p-6 text-[var(--white)]">
+            <h3 class="font-display text-2xl font-extrabold">Frontend</h3>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              <li class="tag border-[var(--white)] px-3 py-1 text-sm font-bold">HTML</li>
+              <li class="tag border-[var(--white)] px-3 py-1 text-sm font-bold">CSS</li>
+              <li class="tag border-[var(--white)] px-3 py-1 text-sm font-bold">Tailwind CSS</li>
+            </ul>
+          </article>
+          <article class="card-edge bg-[var(--teal)] p-6 text-[var(--white)]">
+            <h3 class="font-display text-2xl font-extrabold">Back-end and data</h3>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              <li class="tag border-[var(--white)] px-3 py-1 text-sm font-bold">Microsoft Access</li>
+
+
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="bg-projects bg-[#ebe5fa]">
+    <section id="projects" class="mx-auto max-w-6xl px-5 py-20">
+      <h2 class="font-display text-4xl font-extrabold sm:text-5xl">Projects</h2>
+      <div class="mt-12 grid gap-12 md:grid-cols-2 lg:grid-cols-3">
+
+        <article class="card-edge flex flex-col bg-[var(--white)]">
+          <img src="images/project-campus.jpg" alt="Screenshot of the Smart IT Campus app design" width="800" height="500" class="aspect-[16/10] w-full border-b-[3px] border-[var(--ink)] bg-[var(--sun)] object-cover">
+          <div class="flex flex-1 flex-col p-6">
+            <h3 class="font-display text-2xl font-extrabold">Smart IT Campus</h3>
+            <p class="mt-3">
+              A team project for an IT campus: a student app and an admin dashboard. We drew the screens in Figma first, then started building them in HTML and CSS.
+            </p>
+            <p class="mt-4 font-bold">Role: <span class="font-normal">[your part in the team]</span></p>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              <li class="tag bg-[var(--sky)] px-3 py-1 text-sm font-bold">Figma</li>
+              <li class="tag bg-[var(--sky)] px-3 py-1 text-sm font-bold">HTML</li>
+              <li class="tag bg-[var(--sky)] px-3 py-1 text-sm font-bold">CSS</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card-edge flex flex-col bg-[var(--white)]">
+          <img src="images/project-travel.jpg" alt="Screenshot of the travel agency database relationships diagram" width="800" height="500" class="aspect-[16/10] w-full border-b-[3px] border-[var(--ink)] bg-[var(--coral)] object-cover">
+          <div class="flex flex-1 flex-col p-6">
+            <h3 class="font-display text-2xl font-extrabold">Travel Agency Database</h3>
+            <p class="mt-3">
+              A Microsoft Access database for a travel agency. I planned the tables with an ERD, then normalized them so the same information is not repeated in many places.
+            </p>
+            <p class="mt-4 font-bold">Role: <span class="font-normal">[your part in the project]</span></p>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              <li class="tag bg-[var(--sky)] px-3 py-1 text-sm font-bold">Microsoft Access</li>
+              <li class="tag bg-[var(--sky)] px-3 py-1 text-sm font-bold">ERD</li>
+              <li class="tag bg-[var(--sky)] px-3 py-1 text-sm font-bold">Normalization</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card-edge flex flex-col bg-[var(--white)] md:col-span-2 lg:col-span-1">
+          <img src="images/project-portfolio.jpg" alt="Screenshot of this portfolio website on a phone and a laptop" width="800" height="500" class="aspect-[16/10] w-full border-b-[3px] border-[var(--ink)] bg-[var(--glass)] object-cover">
+          <div class="flex flex-1 flex-col p-6">
+            <h3 class="font-display text-2xl font-extrabold">This portfolio</h3>
+            <p class="mt-3">
+              My ITE 1 final project: a one-page site built with HTML and Tailwind CSS, made to work on phone, tablet and desktop.
+            </p>
+            <p class="mt-4 font-bold">Role: <span class="font-normal">Designer and developer</span></p>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              <li class="tag bg-[var(--sky)] px-3 py-1 text-sm font-bold">HTML</li>
+              <li class="tag bg-[var(--sky)] px-3 py-1 text-sm font-bold">Tailwind CSS</li>
+              <li class="tag bg-[var(--sky)] px-3 py-1 text-sm font-bold">Vercel</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+    </div>
+
+    <section id="contact" class="border-t-4 border-[var(--ink)] bg-[var(--coral)] py-20 text-[var(--white)]">
+      <div class="mx-auto max-w-6xl px-5">
+        <h2 class="font-display text-4xl font-extrabold sm:text-6xl">Want to work together?</h2>
+        <p class="mt-5 max-w-xl text-xl">Send me a message about a project or a school collaboration. I'm based in Manila.</p>
+        <ul class="mt-10 flex flex-col gap-4 text-lg font-bold sm:flex-row sm:flex-wrap sm:gap-x-10">
+          <li><a class="squiggle break-all" href="mailto:youremail@example.com">youremail@example.com</a></li>
+          <li><a class="squiggle" href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a class="squiggle" href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+        <p class="font-hand mt-12 inline-block text-3xl text-[var(--sun)]">Prince Harry Oligo</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-[var(--ink)] px-5 py-6 text-center text-sm text-[var(--white)]">
+    <p>&copy; 2026 Prince Harry Oligo. Designed and written by me.</p>
+  </footer>
+
+</body>
+</html>
